@@ -14,3 +14,10 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+# CCIE Security Lab Portfolio – Rajendra Prasad
+
+## Overview
+This repository showcases my hands-on lab work aligned with **CCIE Security–level enterprise network security deployments**.  
+The purpose of this portfolio is to demonstrate **design thinking, configuration expertise, verification, and troubleshooting skills** across major security technologies used in real-world environments.
+
