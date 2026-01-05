@@ -43,7 +43,3 @@ I am currently transitioning from Senior IT Support into **Network & Security En
 - **Routing**: Cisco IOS / IOS-XE  
 - **Identity**: Cisco ISE  
 - **Other Vendors**: Palo Alto (basic), FortiGate (basic)
-
----
-
-## Repository Structure
